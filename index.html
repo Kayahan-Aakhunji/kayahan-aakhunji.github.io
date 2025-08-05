@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kayahan Aakhunji</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="https://res.cloudinary.com/debkxeydc/image/upload/v1752848155/icon-2_nwcjpz.jpg"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css"
+    />
+  </head>
+  <body>
+    <div id="scroll-container" data-scroll-container>
+      <section class="intro" data-scroll data-scroll-speed="-5">
+        <div id="loader">
+          <img
+            src="https://res.cloudinary.com/debkxeydc/image/upload/v1752848155/icon-2_nwcjpz.jpg"
+          />
+        </div>
+        <div class="main">
+          <div class="name">
+            <h1 data-scroll>Kayahan Aakhunji</h1>
+            <p class="role" data-scroll>A professional web developer</p>
+          </div>
+          <div class="code">
+            <div class="code-block">
+              <p>function introduce() {</p>
+              <p>const name = "Kayahan Aakhunji";</p>
+              <p>const role = "Web Developer";</p>
+              <p>
+                const tools = ["HTML", "CSS", "JavaScript", "React", "GSAP"];
+              </p>
+              <p>
+                return `${name} is a ${role} skilled in ${tools.join(", ")}.`;
+              </p>
+              <p>}</p>
+              <p>console.log(introduce());<span class="cursor">|</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" data-scroll data-scroll-speed="1">
+        <h2 class="project-title">Some Of My Works,</h2>
+        <div id="trig"></div>
+        <div class="project-list">
+          <a
+            href="https://wanderlust-3e20.onrender.com"
+            class="project"
+            target="_blank"
+          >
+            <img
+              src="https://res.cloudinary.com/debkxeydc/image/upload/v1752848156/web-1_sy9iyh.png"
+              alt="project"
+            />
+            <p>WanderLust</p>
+            <span>check out</span>
+          </a>
+          <a
+            href="https://kayahan-aakhunji.github.io"
+            class="project"
+            target="_blank"
+          >
+            <img
+            src=https://res.cloudinary.com/debkxeydc/image/upload/v1754326484/Screenshot_2025-08-04_222325_jrkvvc.png
+            alt="project" />
+            <p>Portfolio</p>
+            <span>check out</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="about" data-scroll>
+        <div class="tech">
+          <h1>Technologies I Work With</h1>
+          <p>HTML CSS JS</p>
+          <p>NODE.JS EXPRESS.JS</p>
+          <p>MONGODB SQL</p>
+          <p>GIT GITHUB</p>
+          <div class="otherLib">
+            <h3>Other libraries I Use</h3>
+            <p>BOOTSTRAP TAILWIND</p>
+            <p>LOCOMOTIVE GSAP</p>
+            <p>FRAMER MOTION</p>
+          </div>
+        </div>
+        <br />
+        <div class="location">
+          <h1>Location</h1>
+          <p>Currently i am living at Gujrat,Rajkot</p>
+        </div>
+        <br />
+        <div class="education">
+          <h1>Education</h1>
+          <p>I Am Currently doing BCA</p>
+          <p>From Marwadi University</p>
+        </div>
+      </section>
+
+      <section class="contact" data-scroll>
+        <h1>Contact Me</h1>
+        <div class="socials">
+          <a href="https://linkedin.com" target="_blank"
+            ><i class="fa-brands fa-linkedin-in"></i
+          ></a>
+          <a href="https://github.com" target="_blank"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a href="https://instagram.com" target="_blank"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a href="mailto:m.kayahanaakhunji@gmail.com"
+            ><i class="fa-regular fa-envelope"></i
+          ></a>
+        </div>
+      </section>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
